@@ -1,0 +1,190 @@
+/* components/StaffingOnboardingSection.module.scss */
+
+.section {
+    background-color: #f3f4f6;
+    padding: 3.8rem 1.5rem 4.1rem;
+  }
+  
+  .sectionInner {
+    position: relative;
+    max-width: 1120px;
+    margin: 0 auto;
+    background-color: #f9fafb;
+    padding: 2.4rem 2.6rem 2.8rem;
+  }
+  
+  /* Corners */
+  
+  .cornerTopLeft,
+  .cornerTopRight,
+  .cornerBottomLeft,
+  .cornerBottomRight {
+    position: absolute;
+    width: 26px;
+    height: 26px;
+    border: 1px solid #9ca3af;
+    background: transparent;
+  }
+  
+  .cornerTopLeft {
+    top: 1.2rem;
+    left: 1.2rem;
+    border-right: none;
+    border-bottom: none;
+  }
+  
+  .cornerTopRight {
+    top: 1.2rem;
+    right: 1.2rem;
+    border-left: none;
+    border-bottom: none;
+  }
+  
+  .cornerBottomLeft {
+    bottom: 1.2rem;
+    left: 1.2rem;
+    border-right: none;
+    border-top: none;
+  }
+  
+  .cornerBottomRight {
+    bottom: 1.2rem;
+    right: 1.2rem;
+    border-left: none;
+    border-top: none;
+  }
+  
+  /* Label */
+  
+  .labelRow {
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid #d4d4d8;
+    margin-bottom: 2.3rem;
+  }
+  
+  .labelGroup {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #6b7280;
+  }
+  
+  .labelDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background-color: #2563eb;
+  }
+  
+  .labelText {
+    white-space: nowrap;
+  }
+  
+  /* Header */
+  
+  .headerRow {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.6fr);
+    gap: 3rem;
+    margin-bottom: 2.6rem;
+  }
+  
+  .headerLeft {
+    max-width: 30rem;
+  }
+  
+  .heading {
+    font-size: clamp(2.2rem, 2.7vw, 2.8rem);
+    line-height: 1.15;
+    font-weight: 500;
+    color: #020617;
+  }
+  
+  .headerRight {
+    font-size: 0.98rem;
+    line-height: 1.9;
+    color: #4b5563;
+    max-width: 30rem;
+  }
+  
+  /* Steps */
+  
+  .stepsRow {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    margin-top: 0.5rem;
+  }
+  
+  .stepCard {
+    border: 1px solid #e5e7eb;
+    border-right: none;
+    background-color: #f9fafb;
+  }
+  
+  .stepCard:last-child {
+    border-right: 1px solid #e5e7eb;
+  }
+  
+  .stepInner {
+    padding: 1.8rem 1.9rem 2rem;
+    background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+    background-size: 9px 9px;
+  }
+  
+  .stepIcon {
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .stepTitle {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #020617;
+    margin-bottom: 0.7rem;
+  }
+  
+  .stepBody {
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: #4b5563;
+  }
+  
+  /* Responsive */
+  
+  @media (max-width: 900px) {
+    .headerRow {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2rem;
+    }
+  
+    .stepsRow {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  
+    .stepCard:nth-child(2n) {
+      border-right: 1px solid #e5e7eb;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .section {
+      padding-inline: 1.25rem;
+    }
+  
+    .sectionInner {
+      padding-inline: 1.6rem;
+    }
+  
+    .stepsRow {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  
+    .stepCard {
+      border-right: 1px solid #e5e7eb;
+    }
+  }
+  

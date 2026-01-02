@@ -1,0 +1,411 @@
+/* components/Hero.module.scss */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(4.5rem, 10vh, 6rem) 1.5rem 4rem;
+    background:
+      radial-gradient(circle at top left, #1e293b 0, #020617 45%, #000 100%);
+    color: #f9fafb;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+      "Inter", sans-serif;
+  }
+  
+  .heroInner {
+    position: relative;
+    z-index: 2;
+    max-width: 1120px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: clamp(2.5rem, 5vw, 4rem);
+    align-items: center;
+  }
+  
+  /* -------- LEFT SIDE -------- */
+  
+  .left {
+    max-width: 36rem;
+  }
+  
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.25rem 0.9rem;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(59, 130, 246, 0.4);
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #93c5fd;
+  }
+  
+  .title {
+    margin-top: 1.4rem;
+    font-size: clamp(2.4rem, 3.4vw, 3.3rem);
+    line-height: 1.05;
+    font-weight: 700;
+  }
+  
+  .subtitle {
+    margin-top: 1rem;
+    font-size: 0.975rem;
+    line-height: 1.7;
+    color: #cbd5f5;
+    max-width: 32rem;
+  }
+  
+  .actions {
+    margin-top: 1.8rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+  }
+  
+  .primaryBtn,
+  .secondaryBtn,
+  .chatBtn {
+    border-radius: 999px;
+    padding: 0.75rem 1.4rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition:
+      transform 0.15s ease-out,
+      box-shadow 0.15s ease-out,
+      background 0.15s ease-out,
+      border-color 0.15s ease-out,
+      color 0.15s ease-out;
+    white-space: nowrap;
+  }
+  
+  .primaryBtn {
+    background-image: linear-gradient(120deg, #3b82f6, #6366f1);
+    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.5);
+    color: #f9fafb;
+  }
+  
+  .primaryBtn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 24px 50px rgba(37, 99, 235, 0.7);
+  }
+  
+  .secondaryBtn {
+    background: transparent;
+    border: 1px solid rgba(148, 163, 184, 0.7);
+    color: #e5e7eb;
+  }
+  
+  .secondaryBtn:hover {
+    border-color: #60a5fa;
+    background: rgba(15, 23, 42, 0.9);
+  }
+  
+  /* Trust row */
+  
+  .trustRow {
+    margin-top: 2.2rem;
+  }
+  
+  .trustLabel {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: #6b7280;
+    margin-bottom: 0.75rem;
+  }
+  
+  .logoRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  
+  .logoPill {
+    font-size: 0.75rem;
+    padding: 0.35rem 0.8rem;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(31, 41, 55, 0.9);
+    color: #9ca3af;
+  }
+  
+  /* -------- RIGHT SIDE / MOTION CARD -------- */
+  
+  .right {
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  .radarCard {
+    position: relative;
+    max-width: 340px;
+    width: 100%;
+    padding: 1.8rem 1.5rem 1.5rem;
+    border-radius: 1.8rem;
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    background: radial-gradient(
+        circle at top,
+        rgba(37, 99, 235, 0.28),
+        transparent 60%
+      ),
+      rgba(15, 23, 42, 0.9);
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.9);
+    backdrop-filter: blur(18px);
+  }
+  
+  /* The animated circular “radar” */
+  
+  .radar {
+    position: relative;
+    width: min(260px, 70vw);
+    aspect-ratio: 1 / 1;
+    margin: 0 auto 1.5rem;
+    border-radius: 999px;
+    background: radial-gradient(
+      circle at 30% 20%,
+      rgba(129, 140, 248, 0.7) 0,
+      rgba(37, 99, 235, 0.9) 35%,
+      rgba(15, 23, 42, 1) 70%
+    );
+    box-shadow: 0 0 45px rgba(59, 130, 246, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  
+  /* Pulsing rings */
+  .radar::before,
+  .radar::after {
+    content: "";
+    position: absolute;
+    inset: 18%;
+    border-radius: inherit;
+    border: 1px solid rgba(191, 219, 254, 0.5);
+    animation: pulse-ring 3.2s infinite ease-out;
+  }
+  
+  .radar::after {
+    inset: 30%;
+    opacity: 0.6;
+    animation-delay: 0.9s;
+  }
+  
+  /* Mic icon in the center */
+  
+  .micWrapper {
+    position: relative;
+    width: 72px;
+    height: 72px;
+    border-radius: 999px;
+    background: radial-gradient(circle, #f9fafb 0, #e5e7eb 40%, #cbd5f5 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .micBody {
+    width: 22px;
+    height: 30px;
+    border-radius: 999px;
+    background: #111827;
+    position: relative;
+  }
+  
+  .micBody::before,
+  .micBody::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    border: 2px solid #111827;
+  }
+  
+  .micBody::before {
+    inset: -3px -7px;
+    border-top-color: transparent;
+  }
+  
+  .micBody::after {
+    width: 14px;
+    height: 12px;
+    bottom: -11px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-top: 2px solid #111827;
+    border-left-color: transparent;
+    border-right-color: transparent;
+    border-bottom-color: transparent;
+  }
+  
+  .micStand {
+    position: absolute;
+    width: 26px;
+    height: 14px;
+    background: #111827;
+    border-radius: 999px;
+    bottom: 10px;
+  }
+  
+  /* Card bottom content */
+  
+  .radarFooter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  
+  .radarTitle {
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+  
+  .radarSubtitle {
+    font-size: 0.78rem;
+    color: #9ca3af;
+    margin-top: 0.15rem;
+  }
+  
+  .chatBtn {
+    background: rgba(15, 23, 42, 1);
+    border: 1px solid rgba(96, 165, 250, 0.9);
+    color: #dbeafe;
+    padding-inline: 1rem;
+  }
+  
+  .chatBtn:hover {
+    background: #1d4ed8;
+    border-color: #93c5fd;
+  }
+  
+  /* -------- BACKGROUND MOTION -------- */
+  
+  .bgOrb {
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(32px);
+    opacity: 0.5;
+    pointer-events: none;
+    z-index: 0;
+  }
+  
+  .bgOrbOne {
+    width: 420px;
+    height: 420px;
+    background: radial-gradient(circle, #4f46e5, transparent 60%);
+    top: -120px;
+    right: -80px;
+    animation: float-orb 16s ease-in-out infinite alternate;
+  }
+  
+  .bgOrbTwo {
+    width: 260px;
+    height: 260px;
+    background: radial-gradient(circle, #0ea5e9, transparent 60%);
+    bottom: -80px;
+    left: -40px;
+    animation: float-orb 18s ease-in-out infinite alternate-reverse;
+  }
+  
+  /* Animated blueprint-style grid */
+  
+  .gridOverlay {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(
+        to right,
+        rgba(30, 64, 175, 0.3) 1px,
+        transparent 1px
+      ),
+      linear-gradient(
+        to bottom,
+        rgba(30, 64, 175, 0.3) 1px,
+        transparent 1px
+      );
+    background-size: 80px 80px;
+    opacity: 0.25;
+    mix-blend-mode: soft-light;
+    pointer-events: none;
+    z-index: 1;
+    animation: pan-grid 40s linear infinite;
+  }
+  
+  /* -------- ANIMATIONS -------- */
+  
+  @keyframes float-orb {
+    0% {
+      transform: translate3d(0, 0, 0);
+    }
+    100% {
+      transform: translate3d(20px, -30px, 0);
+    }
+  }
+  
+  @keyframes pan-grid {
+    0% {
+      background-position: 0 0, 0 0;
+    }
+    100% {
+      background-position: 160px 160px, 160px 160px;
+    }
+  }
+  
+  @keyframes pulse-ring {
+    0% {
+      transform: scale(1);
+      opacity: 0.7;
+    }
+    100% {
+      transform: scale(1.22);
+      opacity: 0;
+    }
+  }
+  
+  /* -------- RESPONSIVE -------- */
+  
+  @media (max-width: 900px) {
+    .heroInner {
+      grid-template-columns: 1fr;
+    }
+  
+    .right {
+      justify-content: flex-start;
+    }
+  
+    .radarCard {
+      margin-inline: auto;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .hero {
+      padding-inline: 1.25rem;
+      padding-top: 4rem;
+    }
+  
+    .title {
+      font-size: 2rem;
+    }
+  
+    .actions {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  
+    .primaryBtn,
+    .secondaryBtn {
+      width: 100%;
+      justify-content: center;
+      text-align: center;
+    }
+  
+    .logoRow {
+      gap: 0.4rem;
+    }
+  }
+  

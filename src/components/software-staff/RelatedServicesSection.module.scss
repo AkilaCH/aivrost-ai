@@ -1,0 +1,246 @@
+/* components/RelatedServicesSection.module.scss */
+
+.section {
+    background-color: #f9fafb;
+    padding: 4.2rem 1.5rem 4.6rem;
+  }
+  
+  .sectionInner {
+    position: relative;
+    max-width: 1120px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 2.4rem 2.6rem 3rem;
+  }
+  
+  /* Corner brackets */
+  
+  .cornerTopLeft,
+  .cornerTopRight,
+  .cornerBottomLeft,
+  .cornerBottomRight {
+    position: absolute;
+    width: 26px;
+    height: 26px;
+    border: 1px solid #d4d4d8;
+    background: transparent;
+  }
+  
+  .cornerTopLeft {
+    top: 1.2rem;
+    left: 1.2rem;
+    border-right: none;
+    border-bottom: none;
+  }
+  
+  .cornerTopRight {
+    top: 1.2rem;
+    right: 1.2rem;
+    border-left: none;
+    border-bottom: none;
+  }
+  
+  .cornerBottomLeft {
+    bottom: 1.2rem;
+    left: 1.2rem;
+    border-right: none;
+    border-top: none;
+  }
+  
+  .cornerBottomRight {
+    bottom: 1.2rem;
+    right: 1.2rem;
+    border-left: none;
+    border-top: none;
+  }
+  
+  /* Label row */
+  
+  .labelRow {
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid #e5e7eb;
+    margin-bottom: 2.3rem;
+  }
+  
+  .labelGroup {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #6b7280;
+  }
+  
+  .labelDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background-color: #2563eb;
+  }
+  
+  .labelText {
+    white-space: nowrap;
+  }
+  
+  /* Header */
+  
+  .headerRow {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.7fr);
+    gap: 3rem;
+    margin-bottom: 2.4rem;
+  }
+  
+  .headerLeft {
+    max-width: 26rem;
+  }
+  
+  .heading {
+    font-size: clamp(2rem, 2.5vw, 2.6rem);
+    line-height: 1.15;
+    font-weight: 500;
+    color: #020617;
+  }
+  
+  .headerRight {
+    font-size: 0.98rem;
+    line-height: 1.9;
+    color: #4b5563;
+  }
+  
+  /* Cards grid */
+  
+  .cardsGrid {
+    margin-top: 1.4rem;
+    border: 1px solid #e5e7eb;
+    background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+    background-size: 9px 9px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  
+  .card {
+    border-right: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+    background-color: rgba(255, 255, 255, 0.96);
+    transition:
+      background-color 0.12s ease-out,
+      transform 0.08s ease-out,
+      box-shadow 0.12s ease-out;
+  }
+  
+  .card:nth-child(3n) {
+    border-right: none;
+  }
+  
+  .cardInner {
+    padding: 1.7rem 1.6rem 1.9rem;
+  }
+  
+  .cardIconRow {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 1.1rem;
+  }
+  
+  .iconCircle {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    border: 1px solid #d4d4d8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #111827;
+    font-size: 0.9rem;
+  }
+  
+  .iconGlyph {
+    transform: translateY(1px);
+  }
+  
+  .cardTitle {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #020617;
+    margin-bottom: 0.2rem;
+  }
+  
+  .cardSubtitle {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: #6b7280;
+    margin-bottom: 0.5rem;
+  }
+  
+  .cardBody {
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: #4b5563;
+    margin-bottom: 1.3rem;
+  }
+  
+  /* CTA */
+  
+  .cardCta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    text-decoration: none;
+    color: #1d4ed8;
+  }
+  
+  .cardCtaArrow {
+    font-size: 0.9rem;
+  }
+  
+  .card:hover {
+    background-color: #f9fafb;
+    transform: translateY(-1px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+  }
+  
+  /* Responsive */
+  
+  @media (max-width: 960px) {
+    .headerRow {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2rem;
+    }
+  
+    .cardsGrid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  
+    .card:nth-child(3n) {
+      border-right: 1px solid #e5e7eb;
+    }
+  
+    .card:nth-child(2n) {
+      border-right: none;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .section {
+      padding-inline: 1.25rem;
+    }
+  
+    .sectionInner {
+      padding-inline: 1.6rem;
+    }
+  
+    .cardsGrid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  
+    .card {
+      border-right: none;
+    }
+  }
+  

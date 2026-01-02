@@ -1,0 +1,155 @@
+/* components/EngagementModels.module.scss */
+
+.section {
+    background-color: #f9fafb;
+    color: #020617;
+    padding: 4rem 1.5rem 4.5rem;
+  }
+  
+  .sectionInner {
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+  
+  /* Label + corners */
+  
+  .sectionLabelRow {
+    position: relative;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #d4d4d8;
+    margin-bottom: 2.5rem;
+  }
+  
+  .labelGroup {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #6b7280;
+  }
+  
+  .labelDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background-color: #2563eb;
+  }
+  
+  .labelText {
+    white-space: nowrap;
+  }
+
+  /* Header row */
+  
+  .headerRow {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 3rem;
+    margin-bottom: 2.4rem;
+    margin-top: 0.75rem;
+  }
+  
+  .heading {
+    font-size: clamp(2rem, 2.3vw, 2.4rem);
+    line-height: 1.2;
+    font-weight: 600;
+  }
+  
+  .headerRight {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: #4b5563;
+  }
+  
+  /* Table wrapper */
+  
+  .tableWrapper {
+    position: relative;
+    border: 1px solid #d4d4d8;
+    overflow-x: auto;
+    background-color: #ffffff;
+  }
+  
+  /* The table and its cells – NOTE: all scoped under .table */
+  
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 720px;
+  
+    th,
+    td {
+      border: 1px solid #e5e7eb;
+      padding: 1rem 1.2rem;
+      vertical-align: middle;
+    }
+  
+    thead th {
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      font-weight: 600;
+      text-align: left;
+      background-color: #f3f4f6;
+    }
+  }
+  
+  .firstHeader {
+    background-color: #0034ff;
+    color: #f9fafb;
+    width: 210px;
+  }
+  
+  .rowLabel {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #111827;
+  }
+  
+  .iconCell {
+    text-align: center;
+  }
+  
+  /* Icons */
+  
+  .circleIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    background-color: #0034ff;
+    color: #f9fafb;
+    font-size: 0.9rem;
+    font-weight: 700;
+  }
+  
+  .dash {
+    color: #9ca3af;
+    font-size: 0.9rem;
+  }
+  
+ 
+  
+  /* Responsive */
+  
+  @media (max-width: 900px) {
+    .headerRow {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.75rem;
+    }
+  
+    .headerRight {
+      font-size: 0.92rem;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .section {
+      padding-inline: 1.25rem;
+    }
+  }
+  

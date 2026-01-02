@@ -1,0 +1,176 @@
+.section {
+    background-color: #ffffff;
+    padding: 4rem 1.5rem 4.5rem;
+  }
+  
+  .sectionInner {
+    position: relative;
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+
+  .sectionLabelRow {
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #d4d4d8;
+    margin-bottom: 2.6rem;
+  }
+  
+  .labelGroup {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #6b7280;
+  }
+  
+  .labelDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background-color: #2563eb;
+  }
+  
+  .labelText {
+    white-space: nowrap;
+  }
+
+  .contentRow {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.1fr);
+    gap: 2.2rem;
+  }
+
+  .imageWrapper {
+    position: relative;
+    width: 100%;
+    min-height: 360px;
+    background-color: #e5e5e5;
+    overflow: hidden;
+  }
+  
+  .image {
+    object-fit: cover;
+    filter: grayscale(1);
+  }
+
+  .panel {
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    padding: 2.1rem 2.2rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.3rem;
+  }
+  
+  .heading {
+    font-size: clamp(2rem, 2.3vw, 2.4rem);
+    line-height: 1.2;
+    font-weight: 600;
+    color: #020617;
+  }
+  
+  .subheading {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: #4b5563;
+  }
+
+  .ctaButton {
+    align-self: flex-start;
+    padding: 0.8rem 1.9rem;
+    border-radius: 0;
+    border: none;
+    background-color: #0034ff;
+    color: #f9fafb;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin-top: 0.3rem;
+    box-shadow: 0 18px 32px rgba(37, 99, 235, 0.75);
+    transition:
+      transform 0.12s ease-out,
+      box-shadow 0.12s ease-out,
+      background-color 0.12s ease-out;
+  }
+  
+  .ctaButton:hover {
+    transform: translateY(-1px);
+    background-color: #1d4ed8;
+    box-shadow: 0 22px 40px rgba(37, 99, 235, 0.9);
+  }
+  
+  .ctaArrow {
+    font-size: 1rem;
+  }
+
+  .benefitsList {
+    margin-top: 0.4rem;
+    display: grid;
+    gap: 1.1rem;
+  }
+  
+  .benefitItem {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0.9rem;
+    align-items: flex-start;
+  }
+  
+  .benefitIconCircle {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    border: 1px solid #111827;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+  }
+  
+  .benefitIcon {
+    font-size: 0.9rem;
+  }
+  
+  .benefitText {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #4b5563;
+  }
+  
+  .benefitTitle {
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 0.1rem;
+  }
+  
+  .benefitBody {
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 960px) {
+    .contentRow {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  
+    .panel {
+      padding: 1.8rem 1.7rem 1.8rem;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .section {
+      padding-inline: 1.25rem;
+    }
+  
+    .imageWrapper {
+      min-height: 260px;
+    }
+  }
+  

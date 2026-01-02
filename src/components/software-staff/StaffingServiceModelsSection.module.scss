@@ -1,0 +1,203 @@
+/* components/StaffingServiceModelsSection.module.scss */
+
+.section {
+    background-color: #ffffff;
+    padding: 4.2rem 1.5rem 4.6rem;
+  }
+  
+  .sectionInner {
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+  
+  /* Label row */
+  
+  .labelRow {
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid #d4d4d8;
+    margin-bottom: 2.4rem;
+  }
+  
+  .labelGroup {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #6b7280;
+  }
+  
+  .labelDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background-color: #2563eb;
+  }
+  
+  .labelText {
+    white-space: nowrap;
+  }
+  
+  /* Heading + copy */
+  
+  .headerRow {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.4fr);
+    gap: 3rem;
+    margin-top: 2.1rem;
+    margin-bottom: 2.6rem;
+  }
+  
+  .headerLeft {
+    max-width: 28rem;
+  }
+  
+  .heading {
+    font-size: clamp(2.2rem, 2.7vw, 2.8rem);
+    line-height: 1.15;
+    font-weight: 500;
+    color: #020617;
+  }
+  
+  .headerRight {
+    font-size: 0.98rem;
+    line-height: 1.9;
+    color: #4b5563;
+    display: grid;
+    gap: 1rem;
+  }
+  
+  /* Table card */
+  
+  .tableCard {
+    border: 1px solid #d4d4d8;
+    position: relative;
+    background-color: #ffffff;
+  }
+  
+  /* dotted pattern background */
+  .tableInner {
+    padding: 1.6rem 1.8rem 1.8rem;
+    background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+    background-size: 9px 9px;
+  }
+  
+  /* the table itself – all selectors are scoped here */
+  
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+  
+    thead th {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: none;
+      letter-spacing: 0.04em;
+      text-align: left;
+    }
+  
+    th,
+    td {
+      padding: 0.9rem 1.1rem;
+      border-bottom: 1px solid #e5e7eb;
+      border-right: 1px solid #e5e7eb;
+      vertical-align: middle;
+    }
+  
+    tr:last-child th,
+    tr:last-child td {
+      border-bottom: none;
+    }
+  
+    th:last-child,
+    td:last-child {
+      border-right: none;
+    }
+  
+    tbody td {
+      font-size: 0.88rem;
+      text-align: center;
+    }
+  }
+  
+  /* Headers */
+  
+  .firstHeader {
+    width: 30%;
+    background-color: #f3f4f6;
+    color: #111827;
+  }
+  
+  .primaryHeader {
+    background-color: #0034ff;
+    color: #f9fafb;
+    text-align: center;
+  }
+  
+  .secondaryHeader {
+    background-color: #f3f4f6;
+    color: #4b5563;
+    text-align: center;
+  }
+  
+  /* Row label */
+  
+  .rowLabel {
+    text-align: left !important;
+    color: #374151;
+    font-weight: 500;
+  }
+  
+  /* Icons */
+  
+  .checkIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 999px;
+    border: 2px solid #0034ff;
+    color: #0034ff;
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+  
+  .dash {
+    font-size: 1rem;
+    color: #6b7280;
+  }
+  
+  /* Responsive */
+  
+  @media (max-width: 900px) {
+    .headerRow {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.8rem;
+    }
+  
+    .tableInner {
+      padding-inline: 1.1rem;
+    }
+  
+    .table {
+      font-size: 0.8rem;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .section {
+      padding-inline: 1.25rem;
+    }
+  
+    .tableCard {
+      overflow-x: auto;
+    }
+  
+    .table {
+      min-width: 640px;
+    }
+  }
+  

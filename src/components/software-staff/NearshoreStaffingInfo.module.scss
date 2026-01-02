@@ -1,0 +1,187 @@
+/* components/NearshoreStaffingInfo.module.scss */
+
+.section {
+    background-color: #ffffff;
+    padding: 4.5rem 1.5rem 4.5rem;
+  }
+  
+  .sectionInner {
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+  
+
+  
+  .topRow {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr);
+    gap: 3rem;
+    margin-bottom: 3.5rem;
+  }
+  
+  .left {
+    max-width: 26rem;
+  }
+  
+  .heading {
+    font-size: clamp(2.2rem, 2.7vw, 2.8rem);
+    line-height: 1.15;
+    font-weight: 500;
+    color: #020617;
+  }
+  
+  .right {
+    position: relative;
+    max-width: 32rem;
+  }
+  
+  /* subtle diagonal background behind the right content */
+  .right::before {
+    content: "";
+    position: absolute;
+    top: -3.5rem;
+    right: -30%;
+    width: 80%;
+    height: 7rem;
+    background: linear-gradient(
+      135deg,
+      rgba(249, 250, 251, 0.95),
+      rgba(249, 250, 251, 0.2)
+    );
+    pointer-events: none;
+    z-index: -1;
+  }
+  
+  .paragraph {
+    font-size: 0.98rem;
+    line-height: 1.9;
+    color: #4b5563;
+    margin-bottom: 1.2rem;
+  }
+  
+  /* Primary CTA */
+  
+  .primaryCta {
+    margin-top: 0.4rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.8rem 1.9rem;
+    border-radius: 0;
+    background-color: #0034ff;
+    color: #f9fafb;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    text-decoration: none;
+    box-shadow: 0 18px 32px rgba(37, 99, 235, 0.85);
+    transition:
+      transform 0.12s ease-out,
+      box-shadow 0.12s ease-out,
+      background-color 0.12s ease-out;
+  }
+  
+  .primaryCta:hover {
+    transform: translateY(-1px);
+    background-color: #1d4ed8;
+    box-shadow: 0 22px 40px rgba(37, 99, 235, 1);
+  }
+  
+  .ctaArrow {
+    font-size: 1rem;
+  }
+  
+  /* Handbook block */
+  
+  .handbook {
+    margin-top: 1rem;
+  }
+  
+  .handbookInner {
+    background-color: #e5e7eb;
+    padding: 2.4rem 2.4rem 2.6rem;
+  }
+  
+  .handbookText {
+    max-width: 52rem;
+    margin-bottom: 1.6rem;
+  }
+  
+  .handbookHeading {
+    font-size: 1.5rem;
+    line-height: 1.4;
+    font-weight: 500;
+    color: #020617;
+    margin-bottom: 0.9rem;
+  }
+  
+  .handbookBody {
+    font-size: 0.95rem;
+    line-height: 1.9;
+    color: #4b5563;
+  }
+  
+  .handbookEmphasis {
+    font-weight: 600;
+    color: #111827;
+  }
+  
+  /* Handbook CTA */
+  
+  .handbookCta {
+    margin-top: 0.4rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 0.9rem 1.9rem;
+    background-color: #0034ff;
+    color: #f9fafb;
+    text-decoration: none;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-weight: 600;
+    border-radius: 0;
+    box-shadow: 0 18px 32px rgba(37, 99, 235, 0.85);
+    transition:
+      transform 0.12s ease-out,
+      box-shadow 0.12s ease-out,
+      background-color 0.12s ease-out;
+  }
+  
+  .handbookCta:hover {
+    transform: translateY(-1px);
+    background-color: #1d4ed8;
+    box-shadow: 0 22px 40px rgba(37, 99, 235, 1);
+  }
+  
+  .handbookArrow {
+    margin-left: 0.45rem;
+    font-size: 1rem;
+  }
+  
+  /* Responsive */
+  
+  @media (max-width: 960px) {
+    .topRow {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2.3rem;
+    }
+  
+    .right::before {
+      display: none;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .section {
+      padding-inline: 1.25rem;
+    }
+  
+    .handbookInner {
+      padding-inline: 1.6rem;
+    }
+  }
+  

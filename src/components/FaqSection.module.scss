@@ -1,0 +1,106 @@
+/* components/FaqSection.module.scss */
+
+.section {
+    background-color: #f3f4f6;
+    padding: 3.5rem 1.5rem 4rem;
+  }
+  
+  .sectionInner {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  .heading {
+    font-size: clamp(2rem, 2.3vw, 2.4rem);
+    line-height: 1.25;
+    font-weight: 600;
+    color: #020617;
+    margin-bottom: 2rem;
+  }
+  
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  
+  /* Each FAQ row */
+  
+  .item {
+    background-color: #e5e7eb;
+  }
+  
+  /* Question button row */
+  
+  .questionRow {
+    width: 100%;
+    padding: 0.95rem 1.4rem;
+    border: none;
+    background: transparent;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.6rem;
+    cursor: pointer;
+    text-align: left;
+  }
+  
+  .qPrefix {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #2563eb;
+  }
+  
+  .questionText {
+    font-size: 0.95rem;
+    color: #111827;
+  }
+  
+  .chevron {
+    font-size: 1rem;
+    color: #4b5563;
+    transform: rotate(0deg);
+    transition: transform 0.15s ease-out;
+  }
+  
+  .chevronOpen {
+    transform: rotate(180deg);
+  }
+  
+  /* Answer panel */
+  
+  .answer {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 1.4rem;
+    transition:
+      max-height 0.22s ease-out,
+      padding-top 0.18s ease-out,
+      padding-bottom 0.18s ease-out;
+    background-color: #f9fafb;
+    border-top: 1px solid #d4d4d8;
+  }
+  
+  .answer p {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: #4b5563;
+  }
+  
+  .answerOpen {
+    max-height: 220px; /* big enough for typical answers */
+    padding-top: 0.8rem;
+    padding-bottom: 0.9rem;
+  }
+  
+  /* Responsive */
+  
+  @media (max-width: 640px) {
+    .section {
+      padding-inline: 1.25rem;
+    }
+  
+    .questionRow {
+      grid-template-columns: auto minmax(0, 1fr) auto;
+    }
+  }
